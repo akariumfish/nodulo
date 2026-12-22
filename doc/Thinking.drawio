@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="3">
+<mxfile host="app.diagrams.net" pages="4">
   <diagram name="Page-1" id="1w1F5nvJLkud4hWD29s-">
     <mxGraphModel dx="2250" dy="2767" grid="1" gridSize="10" guides="0" tooltips="1" connect="0" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="1600" math="0" shadow="0">
       <root>
@@ -316,6 +316,23 @@
         </mxCell>
         <mxCell id="moD-g-t30JRL4WPytfVg-13" parent="1" style="whiteSpace=wrap;html=1;" value="Standard" vertex="1">
           <mxGeometry height="60" width="120" x="100" y="700" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="Q08U-Xwdg1U7ghPHM0An" name="Page-4">
+    <mxGraphModel dx="324" dy="664" grid="1" gridSize="10" guides="0" tooltips="1" connect="0" arrows="0" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="1600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SR1sTVWVnsnRu1RI-P7Q-8" parent="1" style="whiteSpace=wrap;html=1;verticalAlign=top;align=left;" value="Most basic game content :&lt;div&gt;At start : create 2 entity, each has a script to run each tick&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="170" x="80" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="SR1sTVWVnsnRu1RI-P7Q-10" parent="1" style="whiteSpace=wrap;html=1;verticalAlign=top;align=left;" value="Most needed tool :&amp;nbsp;&lt;div&gt;&amp;nbsp; &amp;nbsp; Scripting engine&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="170" x="80" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="SR1sTVWVnsnRu1RI-P7Q-11" parent="1" style="whiteSpace=wrap;html=1;verticalAlign=top;align=left;" value="Script :&lt;div&gt;Set of input / output value&lt;br&gt;&lt;div&gt;&lt;div&gt;Operator&amp;nbsp;&lt;/div&gt;&lt;div&gt;Flow control&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="170" x="80" y="320" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
